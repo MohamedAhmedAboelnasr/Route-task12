@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather App</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="stylesheet.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-<YOUR_HASH_HERE>" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="bg-dark py-3">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <a class="navbar-brand fw-bold" href="#">
+          <i class="fa-solid fa-cloud text-info me-2"></i>Weather
+        </a>
+        <ul class="navbar-nav ms-auto">
+                  <a class="nav-link text-info border border-info rounded-pill px-3" href="#">Home</a>
+          <li class="nav-item"><a href="#" class="nav-link">News</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Live cameras</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Photos</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Weather Section -->
+  <section class="weather-section d-flex flex-column justify-content-center align-items-center text-center">
+    <div class="overlay"></div>
+
+    <!-- Search Box -->
+    <div class="container position-relative z-2 mb-5">
+      <div class="input-group mx-auto" style="max-width:400px;">
+        <input type="text" class="form-control" placeholder="Find your location...">
+        <button class="btn btn-info text-white fw-semibold">Find</button>
+      </div>
+    </div>
+
+    <!-- Weather Boxes -->
+    <div class="container position-relative z-2">
+      <div class="row justify-content-center g-4">
+        <div class="col-md-3 col-sm-6">
+          <div class="weather-card box-light shadow-lg rounded-4 p-4"></div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="weather-card box-dark shadow-lg rounded-4 p-4"></div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="weather-card box-light shadow-lg rounded-4 p-4"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+<footer class="fixed-footer">
+    <div class="footer-top py-3">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <div class="subscribe-box d-flex align-items-center mb-3 mb-md-0">
+          <input type="email" class="form-control me-2" placeholder="Enter your email to subscribe...">
+          <button class="btn btn-info text-white">Subscribe</button>
+        </div>
+
+        <div class="social-icons">
+          <i class="fab fa-facebook-f me-3"></i>
+          <i class="fab fa-twitter me-3"></i>
+          <i class="fab fa-google-plus-g me-3"></i>
+          <i class="fab fa-pinterest-p"></i>
+        </div>
+      </div>
+    </div>
+
+<div class="footer-bottom py-2 text-center small">
+      <p class="mb-0">Copyright © 2014 Company name. Designed by Themezy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>

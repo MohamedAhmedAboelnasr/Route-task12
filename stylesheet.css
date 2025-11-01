@@ -1,0 +1,217 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #0b0f19;
+  color: #ddd;
+}
+
+/* Header */
+header {
+  background-color: #111522;
+}
+.nav-link {
+  transition: 0.3s;
+}
+.nav-link:hover {
+  color: #17a2b8 !important;
+}
+
+/* Breadcrumb */
+.breadcrumb-bar {
+  background-color: #161b2b;
+  color: #aaa;
+}
+.breadcrumb-bar a.breadcrumb-link {
+  display: inline-block;
+  color: #17a2b8;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.breadcrumb-bar a.breadcrumb-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Contact Info Box */
+.contact-info {
+  background-color: #1c2132;
+  border: 1px solid #22273a;
+  box-shadow: 0 0 25px rgba(23, 162, 184, 0.15);
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+/* Dark Inputs */
+.dark-input {
+  background-color: #1c2132;
+  border: 1px solid #2b3044;
+  color: #eee;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.dark-input:focus {
+  border-color: #17a2b8;
+  box-shadow: 0 0 6px rgba(23, 162, 184, 0.6);
+}
+
+/* Buttons */
+.btn-info {
+  background-color: #17a2b8;
+  border: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.btn-info:hover {
+  background-color: #138496;
+  box-shadow: 0 0 10px rgba(23, 162, 184, 0.8);
+}
+
+/* ----------------------------------------------------
+   Footer
+----------------------------------------------------- */
+.footer {
+  background-color: #111522;
+  border-top: 1px solid #1f2435;
+}
+.subscribe-box input {
+  background-color: #1c2132;
+  border: 1px solid #2b3044;
+  color: #ccc;
+  padding: 10px;
+  border-radius: 25px 0 0 25px;
+  outline: none;
+}
+.subscribe-box button {
+  background-color: #17a2b8;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 0 25px 25px 0;
+  transition: 0.3s;
+}
+.subscribe-box button:hover {
+  background-color: #138496;
+  box-shadow: 0 0 10px rgba(23, 162, 184, 0.8);
+}
+.social-icons i {
+  font-size: 18px;
+  margin: 0 10px;
+  cursor: pointer;
+  color: #17a2b8;
+  transition: 0.3s;
+}
+.social-icons i:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+.weather-section {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, rgba(11, 15, 25, 0.7), rgba(11, 15, 25, 0.95)),
+              url("images/city-bg.jpg") center/cover no-repeat;
+  color: #fff;
+  overflow: hidden;
+}
+.weather-section .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(11, 15, 25, 0.7);
+  z-index: 1;
+}
+
+/* Input/Search Bar */
+.input-group .form-control {
+  background-color: #1c2132;
+  border: 1px solid #2b3044;
+  color: #eee;
+  border-radius: 30px 0 0 30px;
+  padding: 12px 20px;
+}
+.input-group .form-control::placeholder {
+  color: #888;
+}
+.input-group .btn-info {
+  border-radius: 0 30px 30px 0;
+  font-weight: 600;
+  padding: 12px 25px;
+  box-shadow: 0 0 10px rgba(23, 162, 184, 0.6);
+}
+.input-group .btn-info:hover {
+  background-color: #138496;
+  box-shadow: 0 0 20px rgba(23, 162, 184, 0.8);
+}
+
+/* Weather Cards */
+.weather-card {
+  background-color: #1c2132;
+  border: 1px solid #2b3044;
+  color: #fff;
+  text-align: center;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 20px;
+  transition: 0.3s ease-in-out;
+}
+.weather-card:hover {
+  box-shadow: 0 0 25px rgba(23, 162, 184, 0.3);
+  transform: translateY(-5px);
+}
+
+/* Card Variants */
+.box-light {
+  background-color: #242b3b;
+}
+.box-dark {
+  background-color: #1a1f2d;
+}
+
+/* Footer (for weather page) */
+footer {
+  background-color: #0b0f19;
+  color: #ccc;
+  padding-top: 40px;
+  padding-bottom: 20px;
+  border-top: 1px solid #1f2435;
+}
+footer .subscribe-box input {
+  background-color: #1c2132;
+  border: 1px solid #2b3044;
+  color: #ccc;
+  padding: 12px 20px;
+  border-radius: 25px 0 0 25px;
+}
+footer .subscribe-box button {
+  background-color: #17a2b8;
+  border-radius: 0 25px 25px 0;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+footer .subscribe-box button:hover {
+  background-color: #138496;
+  box-shadow: 0 0 10px rgba(23, 162, 184, 0.8);
+}
+footer .social-icons i {
+  color: #17a2b8;
+  font-size: 18px;
+  margin: 0 8px;
+  transition: 0.3s;
+}
+footer .social-icons i:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+/* Fix footer to bottom */
+.fixed-footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
